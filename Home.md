@@ -6,13 +6,7 @@
 - [Golden Gethin](Golden-Gethin): the weekly award for the best failure, and its hall of fame
 - [Tutorial schedule](Tutorial-schedule): book your slot for 25 May 2027 or 1 June 2027
 - [Portfolio template](https://github.com/JGL/haicc-portfolio-template): press **Use this template** to start your portfolio (week 1)
-- People: add yourself below, with a link to your portfolio
-
-## People and portfolios
-
-| Name | Portfolio | Lane (A, B or C) |
-|---|---|---|
-| | | |
+- [People on this course]: add yourself, with a link to your portfolio and some other information
 
 Tips on how to edit this and other wiki pages:
 * [A guide how to sign up for a free account at GitHub](https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account)
