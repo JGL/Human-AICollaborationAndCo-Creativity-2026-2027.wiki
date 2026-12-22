@@ -1,4 +1,4 @@
-# Tips on how to edit this page:
+## Tips on how to edit this page:
 
 [A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
@@ -6,7 +6,7 @@
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
-# Individuals:
+## Individuals:
 
 Here is a list of all the people that participated in this course:
 
