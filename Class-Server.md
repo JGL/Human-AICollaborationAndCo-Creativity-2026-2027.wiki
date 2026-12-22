@@ -1,5 +1,3 @@
-# The class server
-
 Joel's laptop (an M5 Max with 128 GB of memory) can act as a model server for the room.
 Use it if your own computer is in lane C, if your battery is dying, or when a task needs a bigger model than yours can hold.
 
