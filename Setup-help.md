@@ -1,5 +1,3 @@
-# Setup help
-
 The full step-by-step guide is `readmes/collaborative_00_SETUP.md` in the course materials. This page is the short version.
 
 ## Which lane am I in?
