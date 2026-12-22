@@ -1,4 +1,4 @@
-# 🏆🦅🏴󠁧󠁢󠁷󠁬󠁳󠁿 The Golden Gethin
+# 🏆🦅🏴󠁧󠁢󠁷󠁬󠁳󠁿
 
 Gethin is the red kite in the sample notes: the fact no model can know unless somebody puts it in the context.
 He is the unit's mascot, and the award is named after him. (There is no red kite emoji, so his mark is 🦅🏴󠁧󠁢󠁷󠁬󠁳󠁿: the nearest bird of prey, an eagle, and the flag of Wales. If you see a plain black flag,
