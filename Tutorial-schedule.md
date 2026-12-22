@@ -12,7 +12,7 @@ question.
 1. 1100-1125: Your name, your Slack username and your portfolio address
 1. 1130-1155: Your name, your Slack username and your portfolio address
 1. 1200-1225: Your name, your Slack username and your portfolio address
-1. 1230-1300: Your name, your Slack username and your portfolio address
+1. 1230-1255: Your name, your Slack username and your portfolio address
 1. 1400-1425: Your name, your Slack username and your portfolio address
 1. 1430-1455: Your name, your Slack username and your portfolio address
 1. 1500-1525: Your name, your Slack username and your portfolio address
@@ -30,7 +30,7 @@ question.
 1. 1100-1125: Your name, your Slack username and your portfolio address
 1. 1130-1155: Your name, your Slack username and your portfolio address
 1. 1200-1225: Your name, your Slack username and your portfolio address
-1. 1230-1300: Your name, your Slack username and your portfolio address
+1. 1230-1255: Your name, your Slack username and your portfolio address
 1. 1400-1425: Your name, your Slack username and your portfolio address
 1. 1430-1455: Your name, your Slack username and your portfolio address
 1. 1500-1525: Your name, your Slack username and your portfolio address
