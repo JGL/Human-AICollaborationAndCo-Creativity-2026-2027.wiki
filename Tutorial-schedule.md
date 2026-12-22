@@ -1,5 +1,3 @@
-# Tutorial schedule
-
 Tutorials are 25 minutes each, on Slack, on Tuesday 25 May and Tuesday 1 June 2027. Everything is due on Moodle by
 1400 on Tuesday 8 June 2027.
 
